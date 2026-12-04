@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183e33">
+  <title>学生登录 · 高校选课系统</title>
+  <link rel="stylesheet" href="./css/portal.css">
+  <script type="module" src="./js/login.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+<header class="site-header">
+  <div class="shell topbar">
+    <a class="identity" href="./index.html" aria-label="高校选课系统首页">
+      <span class="book-mark" aria-hidden="true"><i></i><i></i></span>
+      <span>高校选课系统<small lang="en">Course Portal</small></span>
+    </a>
+    <nav class="main-nav" aria-label="主要导航">
+      <a href="./index.html" aria-current="page">学生登录</a>
+      <a href="./courses.html">可选课程</a>
+    </nav>
+  </div>
+</header>
+<main class="shell login-layout" id="main">
+  <aside class="cover" aria-label="校园课程目录">
+    <div class="cover-outline" aria-hidden="true"></div>
+    <div class="cover-image"><img src="./assets/campus.webp" alt="" fetchpriority="high"></div>
+    <div class="cover-type">
+      <span class="cover-kicker"><i aria-hidden="true"></i> 校园课程目录</span>
+      <p lang="en">Course<br><em>Catalogue</em></p>
+    </div>
+  </aside>
+  <section class="login-panel" aria-labelledby="login-title">
+    <div class="form-wrap">
+      <span class="section-rule" aria-hidden="true"></span>
+      <h1 id="login-title">学生登录</h1>
+      <p class="lead">使用实验账号登录，查看有余位的课程。</p>
+      <p id="session-note" class="notice session-note" role="status" hidden>请先登录。若之前已登录，会话可能已失效。</p>
+      <form id="login-form" autocomplete="off" novalidate>
+        <div class="field">
+          <label for="student-id">学号</label>
+          <div class="input-wrap"><span class="field-icon id-icon" aria-hidden="true"></span>
+            <input id="student-id" name="studentId" type="text" inputmode="numeric" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="请输入学号" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="password">密码</label>
+          <div class="input-wrap"><span class="field-icon lock-icon" aria-hidden="true"></span>
+            <input id="password" name="password" type="password" autocomplete="off" placeholder="请输入密码" required>
+          </div>
+        </div>
+        <p id="login-error" class="notice error-note" role="alert" hidden></p>
+        <button class="button primary" id="login-button" type="submit">登录</button>
+      </form>
+      <p class="session-hint"><span class="clock-icon" aria-hidden="true"></span>连续 30 分钟无操作后，需重新登录。</p>
+      <noscript><p class="notice error-note">请启用 JavaScript 以登录系统。</p></noscript>
+    </div>
+  </section>
+</main>
+<footer class="page-foot shell"><span class="foot-line" aria-hidden="true"></span><span>Web 应用开发 · 教学实验</span></footer>
+</body>
+</html>
